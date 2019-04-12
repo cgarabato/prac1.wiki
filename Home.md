@@ -1,14 +1,12 @@
 # PriceScraper
-***
+
 
 ## Descripción
-
 Extrae los precios de diferentes productos textiles de la página web https://latiendadevalentina.com/.
 Extrae estos datos de las secciones de zapatos y moda:
 "categoria", "subcategoria", "nombre_articulo", "color", "url", "talla", "precio", "descripcion"
 
 ## Miembros del equipo
-***
 La actividad ha sido realizada de manera individual por Carlos Garabatos.
 
 ### Para ejecutar el script es necesario instalar la siguientes bibliotecas:
@@ -20,8 +18,7 @@ La actividad ha sido realizada de manera individual por Carlos Garabatos.
 * pip install time
 
 ## Ficheros del código fuente
-***
-main.py: Contiene toda la implementación del proceso de scraping.
-wiki: XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-csv: Resultado de la importación de datos.
+1. main.py: Contiene toda la implementación del proceso de scraping.
+1. wiki: XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+1. csv: Resultado de la importación de datos.
    
